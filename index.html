@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B A Haveesh | AI Student & Developer Portfolio</title>
+    <meta name="description" content="Professional e-portfolio of B A Haveesh, an Artificial Intelligence BTech student at REVA University. Discover AI/ML projects, academic timeline, and certifications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Gradient Blobs for Glassmorphism Context -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                <span class="logo-text">Haveesh<span class="accent">.ai</span></span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#projects" class="nav-link">AI Showcase</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle dark/light theme" class="theme-btn">
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars icon-bars"></i>
+                    <i class="fa-solid fa-xmark icon-close"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge"><i class="fa-solid fa-sparkles"></i> AI Student & Explorer</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Shaping the Future with <span class="gradient-text">Artificial Intelligence</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong class="highlight-name">B A Haveesh</strong>. An AI enthusiast pursuing BTech in Artificial Intelligence at REVA University. Passionate about solving complex challenges using neural networks, data intelligence, and modern programming.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Explore Showcase <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:haveesh1213@gmail.com" target="_blank" title="Email B A Haveesh"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/haveesh2599" target="_blank" title="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-visual-card">
+                        <div class="card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">haveesh_model.py</span>
+                        </div>
+                        <div class="card-body terminal-code">
+                            <pre><code><span class="code-keyword">import</span> tensorflow <span class="code-keyword">as</span> tf
+<span class="code-keyword">from</span> reva_university <span class="code-keyword">import</span> Haveesh
+
+<span class="code-comment"># Initialize AI developer</span>
+me = Haveesh(year=<span class="code-number">2029</span>)
+
+<span class="code-comment"># Current Focus & Skills</span>
+me.interests = [
+    <span class="code-string">"Deep Learning"</span>, 
+    <span class="code-string">"Neural Architectures"</span>, 
+    <span class="code-string">"Computer Vision"</span>
+]
+
+me.active_study(<span class="code-string">"REVA University"</span>)
+me.status()</code></pre>
+                            <div class="terminal-output">
+                                <span class="output-line">> Status: Training model... Epoch 4/4</span>
+                                <span class="output-line">> Accuracy: 98.4% | Loss: 0.012</span>
+                                <span class="output-line">> Ready for collaboration!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <p class="about-p">
+                            I am a highly motivated student pursuing my <strong>Bachelor of Technology (BTech) in Artificial Intelligence</strong> at <strong>REVA University</strong>, expecting to graduate in <strong>2029</strong>. Located in Bengaluru, Karnataka, India, I operate at the intersection of computational engineering and intelligent automation.
+                        </p>
+                        <p class="about-p">
+                            My academic curriculum focuses on core AI/ML subjects including statistical modeling, neural networks, machine learning algorithms, database systems, and optimization. I am dedicated to applying theoretical concepts to practical, real-world solutions.
+                        </p>
+                        <div class="skills-highlight-grid">
+                            <div class="skill-highlight-item">
+                                <div class="icon-wrapper"><i class="fa-solid fa-code-branch"></i></div>
+                                <h4>Core AI/ML</h4>
+                                <p>Supervised/Unsupervised Learning, Artificial Neural Networks.</p>
+                            </div>
+                            <div class="skill-highlight-item">
+                                <div class="icon-wrapper"><i class="fa-solid fa-cubes"></i></div>
+                                <h4>Data structures</h4>
+                                <p>Algorithms, Optimization, and Problem Solving.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-skills">
+                        <h3 class="skills-title">My Tech Stack</h3>
+                        <div class="skills-container">
+                            <div class="skill-badge" data-category="lang"><i class="fa-brands fa-python text-python"></i> Python</div>
+                            <div class="skill-badge" data-category="framework"><i class="fa-solid fa-gears"></i> TensorFlow</div>
+                            <div class="skill-badge" data-category="framework"><i class="fa-solid fa-chart-line"></i> NumPy & Pandas</div>
+                            <div class="skill-badge" data-category="lang"><i class="fa-brands fa-js-square text-js"></i> JavaScript</div>
+                            <div class="skill-badge" data-category="lang"><i class="fa-brands fa-html5 text-html"></i> HTML5 & CSS3</div>
+                            <div class="skill-badge" data-category="tool"><i class="fa-brands fa-git-alt text-git"></i> Git & GitHub</div>
+                            <div class="skill-badge" data-category="tool"><i class="fa-solid fa-database"></i> SQL Databases</div>
+                            <div class="skill-badge" data-category="theory"><i class="fa-solid fa-robot"></i> Machine Learning</div>
+                            <div class="skill-badge" data-category="theory"><i class="fa-solid fa-network-wired"></i> Neural Networks</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="education-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Academic Milestones</span>
+                    <h2 class="section-title">Education & Certifications</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="edu-cert-grid">
+                    <!-- Education column -->
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-graduation-cap"></i> Academic Journey</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content card-glass">
+                                    <span class="timeline-date">2025 - 2029</span>
+                                    <h4>Bachelor of Technology (BTech)</h4>
+                                    <h5>Artificial Intelligence</h5>
+                                    <p class="institution"><i class="fa-solid fa-university"></i> REVA University</p>
+                                    <p class="location"><i class="fa-solid fa-location-dot"></i> Bengaluru, Karnataka, India</p>
+                                    <div class="edu-details">
+                                        <p>Comprehensive coursework in Artificial Intelligence, including foundations, computer vision, data analysis, neural networks, and algorithms.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications column -->
+                    <div class="cert-column">
+                        <h3 class="column-title"><i class="fa-solid fa-award"></i> Professional Certifications</h3>
+                        <div class="cert-grid">
+                            <div class="cert-card card-glass">
+                                <div class="cert-icon">
+                                    <i class="fa-solid fa-brain-circuit"></i>
+                                </div>
+                                <div class="cert-details">
+                                    <span class="cert-badge">Verified</span>
+                                    <h4>Introduction To Artificial Intelligence</h4>
+                                    <p class="cert-issuer"><i class="fa-solid fa-certificate"></i> Credential & Training</p>
+                                    <p class="cert-desc">Explores fundamental concepts in artificial intelligence, search algorithms, heuristic architectures, knowledge representation, and starter machine learning paradigms.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive AI Showcase Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Interactive Playground</span>
+                    <h2 class="section-title">AI Interactive Showcase</h2>
+                    <div class="divider"></div>
+                    <p class="section-desc">Experience interactive demos showcasing core artificial intelligence concepts built directly into the browser.</p>
+                </div>
+
+                <div class="showcase-tabs">
+                    <button class="tab-btn active" data-tab="nn-tab"><i class="fa-solid fa-network-wired"></i> Neural Network Visualizer</button>
+                    <button class="tab-btn" data-tab="sentiment-tab"><i class="fa-solid fa-face-smile"></i> Sentiment Sandbox</button>
+                    <button class="tab-btn" data-tab="assistant-tab"><i class="fa-solid fa-comments"></i> AI Portfolio Assistant</button>
+                </div>
+
+                <div class="tab-content-container">
+                    <!-- Tab 1: Neural Network Visualizer -->
+                    <div class="tab-content active" id="nn-tab">
+                        <div class="playground-layout">
+                            <div class="playground-demo">
+                                <div class="nn-canvas-container">
+                                    <canvas id="nn-canvas" width="500" height="300"></canvas>
+                                </div>
+                                <div class="nn-controls">
+                                    <button id="btn-nn-train" class="btn btn-small btn-primary"><i class="fa-solid fa-play"></i> Train Epoch</button>
+                                    <button id="btn-nn-reset" class="btn btn-small btn-secondary"><i class="fa-solid fa-rotate-left"></i> Reset Weights</button>
+                                    <div class="speed-control">
+                                        <label for="nn-speed">Speed:</label>
+                                        <input type="range" id="nn-speed" min="1" max="10" value="5">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="playground-info">
+                                <h3>Neural Network Visualizer</h3>
+                                <p>This sandbox simulates a simple feedforward neural network adjusting its weights during backpropagation. Click <strong>Train Epoch</strong> to see data forward-propagating (flashing lines) and weight corrections flowing back.</p>
+                                <div class="nn-metrics">
+                                    <div class="metric-box">
+                                        <span class="metric-label">Epoch</span>
+                                        <span class="metric-value" id="nn-epoch">0</span>
+                                    </div>
+                                    <div class="metric-box">
+                                        <span class="metric-label">Training Loss</span>
+                                        <span class="metric-value" id="nn-loss">0.4500</span>
+                                    </div>
+                                    <div class="metric-box">
+                                        <span class="metric-label">Validation Accuracy</span>
+                                        <span class="metric-value" id="nn-accuracy">54.2%</span>
+                                    </div>
+                                </div>
+                                <div class="playground-tech">
+                                    <span class="tech-tag">HTML5 Canvas</span>
+                                    <span class="tech-tag">Mathematical Weights</span>
+                                    <span class="tech-tag">Neural Simulation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Sentiment Sandbox -->
+                    <div class="tab-content" id="sentiment-tab">
+                        <div class="playground-layout">
+                            <div class="playground-demo">
+                                <div class="sentiment-box">
+                                    <textarea id="sentiment-input" placeholder="Type a sentence here (e.g., 'I absolutely love learning about Artificial Intelligence!')" maxlength="150"></textarea>
+                                    <div class="char-count"><span id="char-current">0</span>/150</div>
+                                </div>
+                                <div class="sentiment-output-widget">
+                                    <div class="gauge-container">
+                                        <div class="gauge-bar" id="gauge-bar"></div>
+                                        <div class="gauge-needle" id="gauge-needle"></div>
+                                    </div>
+                                    <div class="sentiment-label" id="sentiment-label">Neutral</div>
+                                </div>
+                            </div>
+                            <div class="playground-info">
+                                <h3>Sentiment Analysis Sandbox</h3>
+                                <p>A lightweight client-side natural language processing simulation. It tokenizes text input in real-time, matches against a simple sentiment lexicon (positive, negative, amplifier words), and yields an overall sentiment score.</p>
+                                <div class="nlp-details">
+                                    <div class="nlp-stat">
+                                        <span>Detected Tone:</span>
+                                        <span id="detected-tone" class="stat-highlight">Neutral</span>
+                                    </div>
+                                    <div class="nlp-stat">
+                                        <span>Confidence Score:</span>
+                                        <span id="nlp-score" class="stat-highlight">0.0</span>
+                                    </div>
+                                </div>
+                                <div class="playground-tech">
+                                    <span class="tech-tag">Lexical Analysis</span>
+                                    <span class="tech-tag">NLP Simulation</span>
+                                    <span class="tech-tag">Client-side JS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3: AI Assistant -->
+                    <div class="tab-content" id="assistant-tab">
+                        <div class="playground-layout">
+                            <div class="playground-demo">
+                                <div class="chat-container">
+                                    <div class="chat-header">
+                                        <div class="chat-avatar"><i class="fa-solid fa-robot"></i></div>
+                                        <div class="chat-header-info">
+                                            <h4>Haveesh Bot</h4>
+                                            <span class="chat-status">Online</span>
+                                        </div>
+                                    </div>
+                                    <div class="chat-body" id="chat-body">
+                                        <div class="chat-msg bot-msg">
+                                            Hi! I'm Haveesh's AI assistant. Ask me questions about Haveesh's studies, certifications, and skills!
+                                        </div>
+                                    </div>
+                                    <div class="chat-quick-replies">
+                                        <button class="reply-chip" data-question="Where does Haveesh study?">Where does Haveesh study?</button>
+                                        <button class="reply-chip" data-question="What are Haveesh's certifications?">What are Haveesh's certifications?</button>
+                                        <button class="reply-chip" data-question="What skills does Haveesh have?">What skills does Haveesh have?</button>
+                                    </div>
+                                    <div class="chat-footer">
+                                        <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+                                        <button id="chat-send" aria-label="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="playground-info">
+                                <h3>AI Portfolio Assistant</h3>
+                                <p>Have a question? Interact with the rule-based virtual agent trained on B A Haveesh's profile. It handles text inputs and quick response chips for direct interaction.</p>
+                                <p class="note-text"><i class="fa-solid fa-info-circle"></i> Answers are generated locally from the portfolio dataset.</p>
+                                <div class="playground-tech">
+                                    <span class="tech-tag">Intelligent Routing</span>
+                                    <span class="tech-tag">Text Matching</span>
+                                    <span class="tech-tag">Dynamic UI Response</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="divider"></div>
+                    <p class="section-desc">Have a question or looking to collaborate on an AI/ML project? Feel free to reach out using the form below or connect via social links.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card-container">
+                        <!-- Contact Info Cards -->
+                        <div class="contact-info-card card-glass">
+                            <div class="contact-icon-wrapper"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-info-details">
+                                <h4>Email Me</h4>
+                                <p><a href="mailto:haveesh1213@gmail.com">haveesh1213@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card card-glass">
+                            <div class="contact-icon-wrapper"><i class="fa-brands fa-linkedin"></i></div>
+                            <div class="contact-info-details">
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/haveesh2599" target="_blank">haveesh2599</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card card-glass">
+                            <div class="contact-icon-wrapper"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-info-details">
+                                <h4>Location</h4>
+                                <p>Bengaluru, Karnataka, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container card-glass">
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="Enter your name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" required placeholder="Enter your email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                    <input type="text" id="subject" required placeholder="Project collaboration, Inquiry, etc.">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" required placeholder="Write your message here..." rows="5"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+                            </button>
+                            <div id="form-success" class="form-message success-message">
+                                <i class="fa-solid fa-circle-check"></i> Thank you! Your message was sent successfully. (Simulation)
+                            </div>
+                            <div id="form-error" class="form-message error-message">
+                                <i class="fa-solid fa-circle-xmark"></i> Oops! Something went wrong. Please check your fields.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 B A Haveesh. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with <i class="fa-solid fa-heart accent"></i> for AI Excellence</p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
